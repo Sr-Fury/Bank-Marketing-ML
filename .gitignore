@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+*.zip
+/data/*.csv
+/bank_data/
+/bank_marketing_extracted/
+*.tmp
+*.log
+~$*
+.DS_Store
