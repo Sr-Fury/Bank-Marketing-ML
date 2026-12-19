@@ -1,5 +1,17 @@
 <div align="center">
 
+<h2>Université Française en Arménie (UFAR)</h2>
+
+<p>University Machine Learning Project</p>
+
+<p>
+  <strong>Author:</strong> Gor Chalyan<br>
+  <strong>Supervisor:</strong> Dr. Varazdat Avetisyan<br>
+  <strong>Academic Year:</strong> 2026–2027
+</p>
+
+<hr>
+
 <img src="figures/readme/bank-marketing.svg" width="100%" alt="Bank Marketing · Predicting term deposit subscriptions. Subscription rates rose from 5.81% in training to 11.52% in validation and 39.34% in testing.">
 
 **Can we predict whether a customer will subscribe to a term deposit before the call begins?**
