@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="42" viewBox="0 0 164 42" fill="none" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="164" height="42" fill="#a65106" rx="7"/>
+<g transform="translate(13 10) scale(.90)" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M11 6a7 7 0 1 0 0 12M13 6a7 7 0 1 1 0 12M8 16l8-8"/></g><text x="44" y="27" font-size="16" font-weight="700" fill="white" text-anchor="start" letter-spacing="0">Open in Colab</text>
+
+</svg>

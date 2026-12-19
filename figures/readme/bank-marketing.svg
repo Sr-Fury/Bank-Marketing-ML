@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="292" viewBox="0 0 1100 292" fill="none" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1100" height="292" fill="#102d41" rx="18"/>
+<path d="M32 54V44H40V54ZM45 54V36H53V54ZM58 54V28H66V54Z" fill="#66dcca"/><text x="82" y="50" font-size="16" font-weight="700" fill="#87e5d3" text-anchor="start" letter-spacing="2">UFAR   /   MACHINE LEARNING</text>
+<text x="32" y="125" font-size="58" font-weight="700" fill="#ffffff" text-anchor="start" letter-spacing="-2">Bank Marketing</text>
+<text x="34" y="169" font-size="30" font-weight="400" fill="#e0ebf1" text-anchor="start" letter-spacing="-0.6">Predicting term deposit subscriptions</text>
+<text x="35" y="250" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start" letter-spacing="0">Gor Chalyan</text>
+<text x="158" y="250" font-size="19" font-weight="400" fill="#bad3e3" text-anchor="start" letter-spacing="0">·   2026–2027</text>
+<rect x="607" y="35" width="1" height="222" fill="#345267" rx="0"/>
+<text x="648" y="52" font-size="16" font-weight="700" fill="#bad3e3" text-anchor="start" letter-spacing="2">SUBSCRIPTION RATE</text>
+<text x="648" y="101" font-size="19" font-weight="400" fill="#e0ebf1" text-anchor="start" letter-spacing="0">Training</text>
+<rect x="755" y="86" width="224" height="16" fill="#244558" rx="5"/>
+<rect x="755" y="86" width="32.536" height="16" fill="#7bc6e4" rx="5"/>
+<text x="1063" y="101" font-size="19" font-weight="700" fill="#7bc6e4" text-anchor="end" letter-spacing="0">5.81%</text>
+<text x="648" y="156" font-size="19" font-weight="400" fill="#e0ebf1" text-anchor="start" letter-spacing="0">Validation</text>
+<rect x="755" y="141" width="224" height="16" fill="#244558" rx="5"/>
+<rect x="755" y="141" width="64.512" height="16" fill="#7bc6e4" rx="5"/>
+<text x="1063" y="156" font-size="19" font-weight="700" fill="#7bc6e4" text-anchor="end" letter-spacing="0">11.52%</text>
+<text x="648" y="211" font-size="19" font-weight="400" fill="#e0ebf1" text-anchor="start" letter-spacing="0">Test</text>
+<rect x="755" y="196" width="224" height="16" fill="#244558" rx="5"/>
+<rect x="755" y="196" width="220.304" height="16" fill="#66dcca" rx="5"/>
+<text x="1063" y="211" font-size="19" font-weight="700" fill="#66dcca" text-anchor="end" letter-spacing="0">39.34%</text>
+<text x="648" y="251" font-size="16" font-weight="400" fill="#bad3e3" text-anchor="start" letter-spacing="0">45,211 records in chronological order</text>
+
+</svg>

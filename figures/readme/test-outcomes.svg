@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="302" viewBox="0 0 1070 302" fill="none" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1070" height="302" fill="#f2f7f9" rx="16"/>
+<text x="32" y="47" font-size="23" font-weight="700" fill="#102d41" text-anchor="start" letter-spacing="0">What happened in the test period?</text>
+<text x="1036" y="46" font-size="17" font-weight="400" fill="#506679" text-anchor="end" letter-spacing="0">6,782 records</text>
+<text x="32" y="110" font-size="20" font-weight="700" fill="#102d41" text-anchor="start" letter-spacing="0">Subscribers</text>
+<rect x="235" y="80" width="800" height="48" fill="#f4d6b8" rx="6"/>
+<rect x="235" y="80" width="486.0569715142429" height="48" fill="#08776d" rx="6"/>
+<text x="478.0284857571214" y="110" font-size="18" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">1,621 found</text>
+<text x="878.0284857571214" y="110" font-size="18" font-weight="700" fill="#72330d" text-anchor="middle" letter-spacing="0">1,047 missed</text>
+<text x="32" y="192" font-size="20" font-weight="700" fill="#102d41" text-anchor="start" letter-spacing="0">Non-subscribers</text>
+<rect x="235" y="162" width="800" height="48" fill="#f4d6b8" rx="6"/>
+<rect x="235" y="162" width="488.0894506562956" height="48" fill="#08776d" rx="6"/>
+<text x="479.0447253281478" y="192" font-size="18" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">2,510 correctly skipped</text>
+<text x="879.0447253281478" y="192" font-size="18" font-weight="700" fill="#72330d" text-anchor="middle" letter-spacing="0">1,604 flagged</text>
+<text x="32" y="267" font-size="17" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">Each bar shows one actual outcome. Green marks correct predictions, and orange marks errors.</text>
+
+</svg>
