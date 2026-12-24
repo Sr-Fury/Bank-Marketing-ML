@@ -6,7 +6,7 @@
 
 <p>
   <strong>Author:</strong> Gor Chalyan<br>
-  <strong>Supervisor:</strong> Dr. Varazdat Avetisyan<br>
+  <strong>Supervisors:</strong> Dr. Varazdat Avetisyan, Dr. Varuzhan Baghdasaryan<br>
   <strong>Academic Year:</strong> 2026–2027
 </p>
 
